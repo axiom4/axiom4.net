@@ -1,4 +1,4 @@
-FROM python:3.11-alpine
+FROM python:3.14-alpine
 # Setup user
 RUN adduser -D -u 1000 -g 1000 -s /bin/sh www
 # Install runtime dependencies
