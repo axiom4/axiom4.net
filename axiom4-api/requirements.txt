@@ -1,4 +1,4 @@
-asgiref==3.13.0
+asgiref==3.14.0
 attrs==26.1.0
 bleach==6.4.0
 certifi==2026.11.20
@@ -25,8 +25,8 @@ pillow==13.0.0
 pycparser==3.12
 Pygments==2.21.0
 python-dotenv==1.2.4
-PyYAML==6.0.4
-redis==8.2.0
+PyYAML==6.0.5
+redis==8.2.1
 referencing==0.37.0
 requests==2.34.2
 rpds-py==2026.9.1
@@ -35,7 +35,7 @@ sqlparse==0.6.1
 typing_extensions==4.16.0
 tzdata==2026.6
 uritemplate==4.2.0
-urllib3==2.8.0
-uvicorn==0.56.0
+urllib3==2.8.1
+uvicorn==0.58.0
 webencodings==0.6.1
 zipp==4.1.2
