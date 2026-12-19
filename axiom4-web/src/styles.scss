@@ -496,12 +496,25 @@ ul.cloud a:hover::before {
   display: block;
 }
 
+main[role='main'] {
+  // keep the footer below the fold until content loads
+  min-height: 100vh;
+}
+
 .post-carousel-placeholder {
   aspect-ratio: 16/9;
   max-width: 900px;
   margin: 0 auto;
   background-color: rgba(255, 255, 255, 0.05);
   border-radius: 15px;
+  // Reserve the final carousel height (image + caption + controls) to avoid layout shift
+  min-height: 624px;
+}
+
+@media (max-width: 572px) {
+  .post-carousel-placeholder {
+    min-height: calc((100vw - 24px) * 9 / 16 + 657px);
+  }
 }
 
 @media (min-width: 992px) {
