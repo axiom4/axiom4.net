@@ -1,0 +1,16 @@
+{
+  "specVersion": "1.0",
+  "entries": [
+    {
+      "identifier": "urn:air:axiom4.net:blog",
+      "displayName": "AXIOM4.NET Blog",
+      "type": "text/markdown; profile=\"urn:air:agent-skills\"",
+      "url": "https://www.axiom4.net/llms.txt",
+      "description": "Personal blog about information security, web development and DevOps (in Italian).",
+      "representativeQueries": [
+        "blog about information security and DevOps",
+        "web development security articles in Italian"
+      ]
+    }
+  ]
+}

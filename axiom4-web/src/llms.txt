@@ -1,0 +1,14 @@
+# AXIOM4.NET Blog
+
+Personal blog by Riccardo Giannetto about information security, web development and DevOps. Written in Italian.
+
+## Pages
+
+- [Home](https://www.axiom4.net/): Latest blog posts.
+- [Source code](https://github.com/axiom4/axiom4.net): Django REST backend and Angular frontend of this blog.
+
+## Content
+
+- Posts are available at https://www.axiom4.net/blog/posts/{id} and can be filtered by category at https://www.axiom4.net/blog/search/{category}.
+- Static pages are available at https://www.axiom4.net/pages/{slug}.
+- Sitemap: https://www.axiom4.net/sitemap.xml

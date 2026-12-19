@@ -38,6 +38,12 @@
             "inlineStyleLanguage": "scss",
             "assets": [
               "src/robots.txt",
+              "src/llms.txt",
+              {
+                "glob": "**/*",
+                "input": "src/.well-known",
+                "output": "/.well-known"
+              },
               "src/sitemap.xml",
               "src/favicon.ico",
               "src/favicon.png",
