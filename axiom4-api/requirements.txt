@@ -26,7 +26,7 @@ pycparser==3.12
 Pygments==2.21.0
 python-dotenv==1.2.4
 PyYAML==6.0.4
-redis==8.2.0
+redis==8.2.1
 referencing==0.37.0
 requests==2.34.2
 rpds-py==2026.9.1
